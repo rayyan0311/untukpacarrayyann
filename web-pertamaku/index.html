@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Kamu ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card" id="main-card">
+        <div class="heart-icon">❤️</div>
+        
+        <div id="page1">
+            <h1 class="title">Hai Sayang... ✨</h1>
+            <p class="message">Aku mau nanya sesuatu deh sama kamu. Jawab jujur yaaa?</p>
+            <button class="btn btn-next" onclick="nextPage()">Mau Nanya Apa? 👉</button>
+        </div>
+
+        <div id="page2" class="hidden">
+            <h1 class="title">Kamu Sayang Gak Sama Aku? 🥺</h1>
+            <div class="btn-group">
+                <button class="btn btn-yes" onclick="showLove()">SAYANG BANGET!</button>
+                <button class="btn btn-no" id="btn-no" onmouseover="moveButton()">Gak.</button>
+            </div>
+        </div>
+
+        <div id="page3" class="hidden">
+            <h1 class="title">Yeaaay! I Love You Too! 💖</h1>
+            <p class="message">Makasih ya udah selalu ada buat aku. Pokoknya kita gak boleh marahan lama-lama! 🥰</p>
+            <div class="floating-hearts" id="hearts-container"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
